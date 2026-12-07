@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+*.sqlite3.lock
+*.sqlite3.lock-*
+*.tmp
+my_replay*.csv
+btcusdt_5m.csv
+btcusdt_signals.csv
